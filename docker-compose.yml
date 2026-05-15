@@ -116,6 +116,7 @@ services:
     logging: *default-logging
     depends_on:
       - traefik
+      - redis
 
   postgres:
     image: postgres:15-alpine
