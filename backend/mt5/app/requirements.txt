@@ -6,3 +6,5 @@ flasgger
 python-json-logger
 flask
 MetaTrader5
+PyJWT==2.8.0
+redis==5.2.0

@@ -116,6 +116,7 @@ services:
     logging: *default-logging
     depends_on:
       - traefik
+      - redis
 
   postgres:
     image: postgres:15-alpine
@@ -254,7 +255,7 @@ services:
       - prometheus
       - traefik
     ports:
-      - 3000:3000
+      - 3001:3000
     cpus: 0.5
     mem_limit: 512m
     networks:
